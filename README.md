@@ -2,6 +2,12 @@
 
 A full-stack SaaS web application built for self-study and reading library owners to manage seats, shifts, partial/full fee collection, renewals, expenses, QR attendance, staff roles, and multi-branch operations.
 
+## Live Deployment (Railway)
+
+- **Live App (Frontend)**: https://seatflow-frontend-production.up.railway.app
+- **Public Seat Inquiry Page**: https://seatflow-frontend-production.up.railway.app/?public=1
+- **Backend API**: https://seatflow-backend-production.up.railway.app
+
 ---
 
 ## Features
