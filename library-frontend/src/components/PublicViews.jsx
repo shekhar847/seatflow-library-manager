@@ -156,7 +156,7 @@ export function PublicInquiryView({ branchId }) {
               <div style={{ fontWeight: 700, fontSize: "14px" }}>{s.label}</div>
               <div style={{ fontSize: "11.5px", color: "#64748b" }}>{s.timing}</div>
               <div style={{ marginTop: "6px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <span style={{ fontWeight: 800, color: "#4f46e5" }}>{formatCurrency(s.fee)}/mo</span>
+                <span style={{ fontWeight: 800, color: "var(--brand)" }}>{formatCurrency(s.fee)}/mo</span>
                 <span className={`sf-badge ${s.availableSeats > 0 ? "sf-badge-paid" : "sf-badge-danger"}`}>
                   {s.availableSeats} left
                 </span>

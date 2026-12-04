@@ -72,7 +72,7 @@ export function ReceiptModal({ booking, branch, receipt, onClose }) {
             </div>
             <div className="sf-detail-row" style={{ fontSize: "15px", paddingTop: "4px" }}>
               <span style={{ fontWeight: 700 }}>Paid ({receipt?.paymentMode || booking.paymentMode || "CASH"})</span>
-              <span style={{ fontWeight: 800, color: "#4f46e5" }}>{formatCurrency(netAmount)}</span>
+              <span style={{ fontWeight: 800, color: "var(--brand)" }}>{formatCurrency(netAmount)}</span>
             </div>
           </div>
 

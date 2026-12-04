@@ -495,7 +495,7 @@ function AdminApp({ theme, onToggleTheme }) {
       .filter((w) => w.status === "WAITING")
       .map((w) => ({
         id: `wait-${w.id}`,
-        color: "#6366f1",
+        color: "#f472b6",
         title: `${w.source === "PUBLIC_INQUIRY" ? "New Public Inquiry" : "Waitlist"}: ${w.studentName}`,
         meta: `${w.preferredShift} • ${w.phone}`,
         onClick: () => { setActiveTab("OPERATIONS"); setNotifOpen(false); },

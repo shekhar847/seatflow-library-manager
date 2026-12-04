@@ -8,10 +8,10 @@
   --border-subtle: #e2e8f0;
   --border-strong: #cbd5e1;
 
-  --brand: #4f46e5;
-  --brand-hover: #4338ca;
-  --brand-soft: #eef2ff;
-  --brand-border: #c7d2fe;
+  --brand: #ec4899;
+  --brand-hover: #db2777;
+  --brand-soft: #fdf2f8;
+  --brand-border: #fbcfe8;
 
   --emerald: #059669;
   --emerald-soft: #ecfdf5;
@@ -45,7 +45,7 @@ body {
   margin: 0;
   background-color: var(--bg-canvas);
   background-image:
-    radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.07) 0px, transparent 48%),
+    radial-gradient(at 0% 0%, rgba(244, 114, 182, 0.1) 0px, transparent 48%),
     radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.06) 0px, transparent 45%);
   background-attachment: fixed;
   color: var(--text-primary);
@@ -94,12 +94,12 @@ select {
   width: 40px;
   height: 40px;
   border-radius: 11px;
-  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  background: linear-gradient(135deg, #f472b6 0%, #ec4899 100%);
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 14px -3px rgba(79, 70, 229, 0.4);
+  box-shadow: 0 6px 14px -3px rgba(236, 72, 153, 0.36);
   flex-shrink: 0;
 }
 
@@ -390,7 +390,7 @@ select {
 .sf-input:focus,
 .sf-select:focus {
   border-color: var(--brand);
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+  box-shadow: 0 0 0 3px rgba(244, 114, 182, 0.2);
 }
 
 .sf-select {
@@ -523,7 +523,7 @@ select {
 
 .sf-seat.selected {
   border-color: var(--brand) !important;
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.22), var(--shadow-md);
+  box-shadow: 0 0 0 3px rgba(244, 114, 182, 0.26), var(--shadow-md);
   transform: translateY(-2px);
 }
 
@@ -634,7 +634,7 @@ select {
 .sf-progress-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #4f46e5, #6366f1);
+  background: linear-gradient(90deg, #f472b6, #ec4899);
   transition: width 0.3s ease;
 }
 
@@ -654,7 +654,7 @@ select {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  background: linear-gradient(135deg, #f472b6, #ec4899);
   color: #fff;
   font-weight: 800;
   font-size: 16px;
@@ -730,9 +730,9 @@ select {
 }
 
 .sf-btn-primary {
-  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  background: linear-gradient(135deg, #f472b6 0%, #ec4899 100%);
   color: #fff;
-  box-shadow: 0 4px 12px -2px rgba(79, 70, 229, 0.38);
+  box-shadow: 0 4px 12px -2px rgba(236, 72, 153, 0.36);
 }
 
 .sf-btn-primary:hover {
@@ -842,7 +842,7 @@ select {
   justify-content: center;
   padding: 20px;
   background:
-    radial-gradient(circle at 15% 20%, rgba(79, 70, 229, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 15% 20%, rgba(244, 114, 182, 0.16) 0%, transparent 45%),
     radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.12) 0%, transparent 45%),
     #f4f6fb;
 }
@@ -1108,7 +1108,7 @@ select {
 
 .sf-kpi-clickable:hover {
   border-color: var(--brand-border);
-  box-shadow: 0 8px 20px -6px rgba(79, 70, 229, 0.18);
+  box-shadow: 0 8px 20px -6px rgba(236, 72, 153, 0.2);
 }
 
 .sf-legend-pill {
@@ -1302,7 +1302,7 @@ select {
 }
 
 .sf-nav-item.active {
-  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
   color: var(--brand);
   border-color: var(--brand-border);
   box-shadow: var(--shadow-xs);
@@ -1428,10 +1428,10 @@ select {
   --border-subtle: #1e293b;
   --border-strong: #334155;
 
-  --brand: #6366f1;
-  --brand-hover: #818cf8;
-  --brand-soft: rgba(99, 102, 241, 0.16);
-  --brand-border: rgba(129, 140, 248, 0.35);
+  --brand: #f472b6;
+  --brand-hover: #f9a8d4;
+  --brand-soft: rgba(244, 114, 182, 0.16);
+  --brand-border: rgba(244, 114, 182, 0.35);
 
   --emerald: #34d399;
   --emerald-soft: rgba(16, 185, 129, 0.15);
@@ -1458,7 +1458,7 @@ select {
 [data-theme="dark"] body {
   background-color: var(--bg-canvas);
   background-image:
-    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.14) 0px, transparent 48%),
+    radial-gradient(at 0% 0%, rgba(244, 114, 182, 0.14) 0px, transparent 48%),
     radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.1) 0px, transparent 45%);
 }
 
@@ -1473,8 +1473,8 @@ select {
 }
 
 [data-theme="dark"] .sf-nav-item.active {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.24) 0%, rgba(79, 70, 229, 0.16) 100%);
-  color: #a5b4fc;
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.24) 0%, rgba(236, 72, 153, 0.14) 100%);
+  color: #f9a8d4;
 }
 
 [data-theme="dark"] .sf-nav-pill.neutral {
@@ -1489,7 +1489,7 @@ select {
 
 [data-theme="dark"] .sf-shift-btn.active {
   background: #1e293b;
-  color: #a5b4fc;
+  color: #f9a8d4;
 }
 
 [data-theme="dark"] .sf-shift-fee {
@@ -1553,7 +1553,7 @@ select {
 
 [data-theme="dark"] .sf-login-page {
   background:
-    radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.2) 0%, transparent 45%),
+    radial-gradient(circle at 15% 20%, rgba(244, 114, 182, 0.18) 0%, transparent 45%),
     radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.14) 0%, transparent 45%),
     #0b1120;
 }

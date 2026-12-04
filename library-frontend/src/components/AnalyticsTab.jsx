@@ -106,7 +106,7 @@ export function AnalyticsTab({ branch, shifts, bookings, payments, expenses, onJ
                   cy="58"
                   r={radius}
                   fill="none"
-                  stroke="#4f46e5"
+                  stroke="#f472b6"
                   strokeWidth="14"
                   strokeDasharray={`${upiDash} ${circumference}`}
                   transform="rotate(-90 58 58)"
@@ -121,7 +121,7 @@ export function AnalyticsTab({ branch, shifts, bookings, payments, expenses, onJ
               </svg>
 
               <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "8px" }}>
-                <div style={{ fontSize: "12.5px", fontWeight: 700, color: "#4f46e5", minHeight: "18px" }}>
+                <div style={{ fontSize: "12.5px", fontWeight: 700, color: "var(--brand)", minHeight: "18px" }}>
                   {hoveredSlice || "Hover chart to inspect"}
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12.5px" }}>

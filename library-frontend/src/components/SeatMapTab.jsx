@@ -477,7 +477,7 @@ export function SeatMapTab({
                       <span className="sf-seat-num">
                         #{String(seatNum).padStart(2, "0")}
                         {category && category !== "STANDARD" && (
-                          <span style={{ fontSize: "9.5px", marginLeft: "4px", padding: "1px 4px", borderRadius: "4px", background: "rgba(79,70,229,0.12)", color: "#4338ca" }}>
+                          <span style={{ fontSize: "9.5px", marginLeft: "4px", padding: "1px 4px", borderRadius: "4px", background: "var(--brand-soft)", color: "var(--brand)" }}>
                             {category}
                           </span>
                         )}
@@ -869,7 +869,7 @@ export function SeatMapTab({
 
                 <label className="sf-checkbox-card">
                   <span>Collect Payment Now?</span>
-                  <input type="checkbox" checked={feePaid} onChange={(e) => setFeePaid(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "#4f46e5" }} />
+                  <input type="checkbox" checked={feePaid} onChange={(e) => setFeePaid(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "#ec4899" }} />
                 </label>
 
                 {feePaid && (
